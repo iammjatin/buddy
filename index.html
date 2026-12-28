@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buddy, a pixel desktop companion</title>
+<meta name="description" content="A pixel Frank Ocean who lives on your desktop, reacts to your music and brings you your reminders. Free for Mac and Windows. An unofficial fan project.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6A04D">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Rethink+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#setup">Skip to setup</a>
+
+<header class="hero stage" id="top" data-phase="golden">
+  <canvas class="sea" aria-hidden="true"></canvas>
+  <canvas class="bust" width="64" height="64" role="img" aria-label="Pixel portrait of Buddy in a red and white headband"></canvas>
+  <nav aria-label="Main"><a class="brand" href="#top">Buddy</a><a href="#try">Try him</a><a href="#setup">Setup</a><a href="#questions">Questions</a></nav>
+  <div class="pitch">
+    <h1>Buddy lives on your desktop</h1>
+    <p>A pixel Frank Ocean who walks along the bottom of your screen, dances to your music and brings you your reminders.</p>
+    <div class="get"></div>
+    <p class="fine phone" hidden>Buddy needs a computer. <button type="button" class="link" id="copy">Copy this page’s link</button> and open it on your Mac or PC.</p>
+    <p class="fine">Free. That’s him by the water. Click him, or pick him up.</p>
+  </div>
+  <div class="floor" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="desk stage" id="try">
+  <canvas class="sea" aria-hidden="true"></canvas>
+  <div class="deskin">
+    <div class="say">
+      <h2>Try him before you download</h2>
+      <p>Picture this as your desktop. Drag him onto the window, dress him up, or have him bring you something. The ocean follows your clock, as it does in the app.</p>
+      <p class="status" role="status"></p>
+    </div>
+    <div class="win" id="win">
+      <div class="stripe" aria-hidden="true"></div>
+      <form id="remind"><label for="what">Remind me to</label><div class="row"><input id="what" value="drink water" maxlength="40" autocomplete="off"><button class="go" id="send">In 5 seconds</button></div></form>
+      <div class="moods" role="group" aria-label="What he’s doing"><button type="button" data-mode="free" aria-pressed="true">Hang out</button><button type="button" data-mode="focus" aria-pressed="false">Focus</button><button type="button" data-mode="music" aria-pressed="false">Music</button><button type="button" data-mode="nap" aria-pressed="false">Nap</button></div>
+      <div class="looks" role="group" aria-label="His clothes"></div>
+      <div class="foot"><p id="worn"></p><button type="button" id="sound" aria-pressed="false">Sound off</button></div>
+    </div>
+  </div>
+  <div class="floor" aria-hidden="true"></div>
+</section>
+
+<section class="does" id="does">
+  <h2>What he does all day</h2>
+  <div class="list">
+    <article><canvas data-anim="hold"></canvas><h3>Brings your reminders</h3><p>Type “call mom at 5pm” or “drink water every hour”. When it’s time he walks in holding a card. Click him when it’s done.</p></article>
+    <article><canvas data-anim="focus"></canvas><h3>Works when you work</h3><p>Start 25, 45 or 60 minutes of focus. He puts his headphones on, sits down beside you, and tells you when to take a break.</p></article>
+    <article><canvas data-anim="dance"></canvas><h3>Hears your music</h3><p>Play something in Spotify or Apple Music and he’ll nod, sway or dance along.</p></article>
+    <article><canvas data-anim="sit_on_window"></canvas><h3>Climbs your windows</h3><p>He scales the side, sits on top with his legs hanging, and rides along when you move the window.</p></article>
+    <article><canvas data-anim="yawn"></canvas><h3>Has moods</h3><p>Ignore him and he gets bored. Poke him too much and he gets annoyed. Work past 11 at night and he starts yawning.</p></article>
+    <article><canvas data-anim="proud"></canvas><h3>Keeps a few secrets</h3><p>Some moves, and one outfit, only turn up once you’ve spent time together.</p></article>
+  </div>
+</section>
+
+<section class="setup" id="setup">
+  <div class="head"><div><h2>Set him up</h2><p class="next" role="status">Pick your computer and follow along. You only do this once.</p></div>
+  <div class="tabs" role="tablist" aria-label="Your computer"><button role="tab" id="t-mac" aria-controls="p-mac" aria-selected="true">Mac</button><button role="tab" id="t-win" aria-controls="p-win" aria-selected="false" tabindex="-1">Windows</button></div></div>
+
+  <div class="panel" id="p-mac" role="tabpanel" aria-labelledby="t-mac">
+    <p class="need">For macOS 14 or newer. To check yours, click the Apple logo, then About This Mac. <a href="downloads/Buddy-for-Mac.zip" download data-os="mac">Download Buddy for Mac</a></p>
+    <ol>
+      <li><div><h3>Open the download</h3><p>Go to your Downloads folder and double-click <b>Buddy-for-Mac.zip</b>. Safari may have opened it already, leaving a folder called <b>Buddy for Mac</b>.</p></div><div class="pic files"><span class="file zip">Buddy-for-Mac.zip</span><i></i><span class="file dir">Buddy for Mac</span></div></li>
+      <li><div><h3>Move him into Applications</h3><p>Open the folder and drag <b>Buddy</b> into <b>Applications</b> in the Finder sidebar.</p></div><div class="pic files"><span class="file app"><canvas data-head></canvas>Buddy</span><i></i><span class="file dir">Applications</span></div></li>
+      <li><div><h3>Try to open him</h3><p>Double-click Buddy. Your Mac will say it can’t check the app, because he isn’t registered with Apple. Click <b>Done</b>, not Move to Trash.</p></div><div class="pic"><div class="dlg"><b>“Buddy” Not Opened</b><p>Apple could not verify this app.</p><div><span class="k">Move to Trash</span><span class="k hit">Done</span></div></div></div></li>
+      <li><div><h3>Allow him</h3><p>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down to the message about Buddy, click <b>Open Anyway</b>, and confirm with your password or fingerprint.</p></div><div class="pic"><div class="dlg"><b>Security</b><p>“Buddy” was blocked to protect your Mac.</p><div><span class="k hit">Open Anyway</span></div></div></div></li>
+      <li><div><h3>Say hi</h3><p>He pops up at the bottom of your screen. His face also sits in the menu bar at the top. Click it for reminders, clothes and settings.</p></div><div class="pic bar top"><span>File</span><span>Edit</span><em></em><span class="face"><canvas data-head></canvas></span><span>5:00 PM</span></div></li>
+    </ol>
+  </div>
+
+  <div class="panel" id="p-win" role="tabpanel" aria-labelledby="t-win">
+    <p class="need">For Windows 10 or 11. There’s nothing else to install. <a href="downloads/Buddy-for-Windows.zip" download data-os="win">Download Buddy for Windows</a></p>
+    <ol>
+      <li><div><h3>Extract the download</h3><p>Open your Downloads folder, right-click <b>Buddy-for-Windows.zip</b> and choose <b>Extract All</b>. Don’t run him from inside the zip.</p></div><div class="pic files"><span class="file zip">Buddy-for-Windows.zip</span><i></i><span class="k hit">Extract All…</span></div></li>
+      <li><div><h3>Give him a home</h3><p>Move <b>Buddy.exe</b> somewhere it can stay, like your Documents folder.</p></div><div class="pic files"><span class="file app"><canvas data-head></canvas>Buddy.exe</span><i></i><span class="file dir">Documents</span></div></li>
+      <li><div><h3>Open him</h3><p>Double-click Buddy.exe. Windows may show a warning, because he isn’t registered with Microsoft. Click <b>More info</b>, then <b>Run anyway</b>.</p></div><div class="pic"><div class="dlg"><b>Windows protected your PC</b><p><u>More info</u></p><div><span class="k hit">Run anyway</span><span class="k">Don’t run</span></div></div></div></li>
+      <li><div><h3>Say hi</h3><p>He pops up on your taskbar. His face also sits by the clock. If you don’t see it, click the small <b>^</b> arrow. Click his face for reminders, clothes and settings.</p></div><div class="pic bar"><em></em><span class="k hit">^</span><span class="face"><canvas data-head></canvas></span><span>5:00 PM</span></div></li>
+    </ol>
+  </div>
+
+  <div class="first">
+    <h3>Once he’s running</h3>
+    <dl>
+      <div><dt>Add your first reminder</dt><dd>Click his face and type “drink water in 20 min”, then press Return or Enter.</dd></div>
+      <div><dt>Add one from any app</dt><dd>Press <span class="os-mac"><kbd>Control</kbd> <kbd>Option</kbd> <kbd>B</kbd></span><span class="os-win"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>B</kbd></span></dd></div>
+      <div><dt>Have him there every day</dt><dd>Tick <span class="os-mac">“Open at login”</span><span class="os-win">“Open when I sign in”</span> in his settings.</dd></div>
+    </dl>
+    <p>Prefer something to keep? <a href="downloads/How-to-install-Buddy.pdf">Open the setup guide as a PDF</a>.</p>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details open><summary>Why does my computer warn me about him?</summary><p>Apple and Microsoft show that warning for any app whose maker hasn’t paid to register with them. It means they haven’t checked Buddy. It doesn’t mean they found something wrong. Only go ahead if you got this page from someone you trust.</p></details>
+    <details><summary>There’s no Open Anyway button on my Mac</summary><p>Double-click Buddy again, click Done, then go straight back to Privacy &amp; Security. The button only shows for a while after you try to open him.</p></details>
+    <details><summary>There’s no Run anyway button on my PC</summary><p>That PC only allows registered apps, which is common on work and school computers. Buddy won’t run there. Please leave its security settings on.</p></details>
+    <details><summary>My browser says the file isn’t commonly downloaded</summary><p>Browsers say that about files few people have downloaded. Choose Keep if you want to go ahead.</p></details>
+    <details><summary>What does he know about me?</summary><p>Your reminders and settings are saved on your own computer. There’s no account, and Buddy never connects to the internet. He notices which app is in front so he can react to it, but he never looks at what’s inside it.</p></details>
+    <details><summary>Will he slow my computer down?</summary><p>He’s very light. In our tests, he used under 1% of one processor core while standing around.</p></details>
+    <details><summary>Does he work on phones or tablets?</summary><p>No, only on Mac and Windows computers.</p></details>
+    <details><summary>How do I remove him?</summary><p>Click his face, untick the option that opens him when you log in, and click Quit. Then delete Buddy from Applications on a Mac, or delete Buddy.exe on Windows.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+<div class="night" data-phase="night">
+  <canvas class="sea" aria-hidden="true"></canvas>
+  <div class="end"><h2>Take him home</h2><div class="get"></div></div>
+  <canvas class="asleep" data-anim="sleep" aria-hidden="true"></canvas>
+  <div class="floor" aria-hidden="true"></div>
+</div>
+  <p class="legal">Buddy is an unofficial, free fan project. It isn’t made, approved or endorsed by Frank Ocean or anyone who works with him. The art and sounds are original.</p>
+</footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
